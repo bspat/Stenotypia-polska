@@ -20,6 +20,7 @@ Charakteryzuje się następującymi cechami:
 * regularne zasady
 * jasne sposoby unikania konfliktów pomiędzy akordami
 * spojrzenie na język z użytkowego punktu widzenia (w przeciwieństwie do systemów angielskich, skupiających się na fonetycznej stronie)
+* najobszerniejsze słowniki pośród systemów dla języka polskiego
 
 ## Zawartość repozytorium
 
