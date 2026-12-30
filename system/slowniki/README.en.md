@@ -23,13 +23,14 @@ All learning materials regarding PSS assume usage of level 0 dictionaries. Advan
 ### Level 0
 Level 0 consists of dictionaries neccessary for the most basic usage of PSS.
 Level 0 includes:
-* pss-rdzenie-bazowe.json - word roots get from list of the 10000 the most frequently used polish words by Jerzy Kazojć, as well as some other roots present in frequent, common words
-* pss-przyrostki-bazowe.json - simple grammatical and morphological suffixes based on Kazojć's list
-* pss-przedrostki-bazowe.json - simple prefixes based on Kazojć's list
+* [pss-rdzenie-bazowe.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-rdzenie-bazowe.json) - word roots get from list of the 10000 the most frequently used polish words by Jerzy Kazojć, as well as some other roots present in frequent, common words
+* [pss-przyrostki-bazowe.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-przyrostki-bazowe.json) - simple grammatical and morphological suffixes based on Kazojć's list
+* [pss-przedrostki-bazowe.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-przedrostki-bazowe.json) - simple prefixes based on Kazojć's list
+* [pss-wrostki.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-wrostki.json) - simple parts used to connect multi-root words
 * pss-skroty-gramatyczne.json - pronouns (including simplified versions of complex pronouns), conjunctions, particles, prepositions
-* pss-interpunkcja.json - interpunction and text formatting
-* pss-komputer.json - emulation of Polish QUERTY keyboard
-* pss-plover.json - usage of Plover software
+* [pss-interpunkcja.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-interpunkcja.json) - interpunction and text formatting
+* [pss-komputer.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-komputer.json) - emulation of Polish QUERTY keyboard
+* [pss-plover.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-plover.json) - usage of Plover software
 
 ### Level 1
 Level 1 consists of dictionaries rendered to be neccessary to use PSS efficiently, but do not expand vocabulary from level 0.
@@ -54,7 +55,7 @@ Level 3 includes:
 * cities and town names not included in Level 2 - due to complexity
 
 ## State of work
-* level 0 - technical dictionaries finished, work on list of 10000 words in progress
-* level 1 - work on list of 10000 words in progress, in order to extract suffixes, prefixes and creating briefs
+* level 0 - mostly done, work on grammatical briefs
+* level 1 - work on briefs
 * level 2 - not started
 * level 3 - not started
