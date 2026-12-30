@@ -16,6 +16,7 @@ Features of PSS:
 * regular rules
 * clearly stated way of resolving conflicts between chords
 * usage-oriented treatment of language (unlike english theories, which are phonetically-oriented)
+* the widest dictionaries amongst Polish language theories
 
 ## Content of repository
 ### [System](https://github.com/bspat/Stenotypia-polska/blob/main/system/README.md)
