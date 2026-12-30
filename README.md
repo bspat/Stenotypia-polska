@@ -40,7 +40,7 @@ W tej części repozytorium znajdują się tłumaczenia podręczników p. Prisci
 Stopień ukończenia poszczególnych elementów:
 * podrecznik --- rozpoczęto, ok. 50%, prace trwają
 * plugin --- zakończono
-* słowniki --- rozpoczęto, gotowe niektóre słowniki poziomu 0 oraz słowniki ćwiczebne dla opublikowanych fragmentów podręcznika
+* słowniki --- nadaje się do użytku, gotowe prawie wszystkie słowniki podstawowe
 * ćwiczenia --- rozpoczęto
 * tlumaczenieErrata --- czeka na rozpoczęcie
 * tlumaczenie --- rozpoczęte, ok. 10%
