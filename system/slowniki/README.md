@@ -22,10 +22,11 @@ Wszystkie materiały dotyczące PSS zakładają używanie słowników poziomu 0,
 ### Poziom 0
 Na poziom 0 składają się słowniki, które są uważane za niezbędne do korzystania z PSS w najbardziej podstawowym zakresie.
 Poziom 0 zawiera następujące słowniki:
-* pss-rdzenie-bazowe.json - rdzenie słów uzyskane na podstawie [listy 10000 najczęściej używanych słów Jerzego Kazojcia](https://pl.wiktionary.org/wiki/Indeks:Polski_-_Najpopularniejsze_s%C5%82owa_1-10000_wersja_Jerzego_Kazojcia), jak również niektóre inne rdzenie
+* [pss-rdzenie-bazowe.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-rdzenie-bazowe.json) - rdzenie słów uzyskane na podstawie [listy 10000 najczęściej używanych słów Jerzego Kazojcia](https://pl.wiktionary.org/wiki/Indeks:Polski_-_Najpopularniejsze_s%C5%82owa_1-10000_wersja_Jerzego_Kazojcia), jak również niektóre inne rdzenie
 występujace w pospolitych, często występujących słowach
-* pss-przyrostki-bazowe.json - proste przyrostki fleksyjne i przyrostki morfologiczne na podstawie listy Jerzego Kazojcia
-* pss-przedrostki-bazowe.json - proste przedrostki na podstawie listy Jerzego Kazojcia
+* [pss-przyrostki-bazowe.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-przyrostki-bazowe.json) - proste przyrostki fleksyjne i przyrostki morfologiczne na podstawie listy Jerzego Kazojcia
+* [pss-przedrostki-bazowe.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-przedrostki-bazowe.json)- proste przedrostki na podstawie listy Jerzego Kazojcia
+* [pss-wrostki.json](https://github.com/bspat/Stenotypia-polska/blob/robocza/system/slowniki/poziom%200/pss-wrostki.json) - wrostki, używane do łączenia wieloczłonowych słów
 * pss-skroty-gramatyczne.json - zaimki (w tym wersje skrócone dla złożonych zaimków), spójniki, przyimki, partykuły
 * [pss-interpunkcja.json](https://github.com/bspat/Stenotypia-polska/blob/main/system/slowniki/poziom%200/pss-interpunkcja.json) - znaki iterpunkcyjne i formatujące tekst
 * [pss-komputer.json](https://github.com/bspat/Stenotypia-polska/blob/main/system/slowniki/poziom%200/pss-komputer.json) - emulacja klawiatury komputera
@@ -56,7 +57,7 @@ Na poziom 3 składać się będą przykładowo takie kategorie:
 
 ## Stan prac
 Na ten moment kształt prac nad słownikami wygląda następująco:
-* poziom 0 - techniczne słowniki zakończono, trwają prace nad listą 10000 słów, celem wyekstrahowania rdzeni, przedrostków i przyrostków
-* poziom 1 - trwają prace nad listą 10000 słów, celem wyekstrahowania przyrostków i przedrostków, oraz wyznaczenia skróceń
+* poziom 0 - praktycznie zakończono, trwają prace nad skrótami gramatycznymi
+* poziom 1 - trwają prace nad wyznaczeniem skróceń
 * poziom 2 - nierozpoczęte
 * poziom 3 - nierozpoczęte
